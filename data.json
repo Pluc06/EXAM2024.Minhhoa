@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "task": "Go to gym",
+    "priority": "High",
+    "status": "To Do"
+  },
+  {
+    "id": 2,
+    "task": "Read a book",
+    "priority": "Low",
+    "status": "Done"
+  },
+  {
+    "id": 3,
+    "task": "Go to market",
+    "priority": "Medium",
+    "status": "In Progress"
+  },
+  {
+    "id": 4,
+    "task": "Write project report",
+    "priority": "High",
+    "status": "To Do"
+  },
+  {
+    "id": 5,
+    "task": "Call dentist",
+    "priority": "Medium",
+    "status": "To Do"
+  }
+]
